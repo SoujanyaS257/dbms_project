@@ -12,7 +12,7 @@ A database-driven web application built with **PHP** and **MySQL** to manage res
 🛠️ Installation
 1. **Clone the Repository**
 ```bash
-git clone https://github.com/your-username/dbms_project.git
+git clone https://github.com/SoujanyaS257/dbms_project.git
 cd dbms_project/Resort-Manager-System
 ```
 
